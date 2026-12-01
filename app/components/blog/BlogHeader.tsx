@@ -12,11 +12,11 @@ export function BlogHeader() {
   const { t } = useTranslations();
 
   return (
-    <header className="glass sticky top-0 z-50 py-3.5">
-      <div className="container flex items-center justify-between gap-4">
-        <Link href="/" className="group flex shrink-0 items-center gap-3">
+    <header className="site-header glass sticky top-0 z-50 py-3.5">
+      <div className="container flex items-center justify-between gap-3">
+        <Link href="/" className="group flex shrink-0 items-center gap-2.5 min-[400px]:gap-3">
           <BrandLogo width={140} height={35} className="h-7" priority alt={t("brand.logoAlt")} />
-          <span className="eyebrow border-l border-line pl-3 whitespace-nowrap text-muted transition-colors group-hover:text-ink">
+          <span className="eyebrow border-l border-line pl-2.5 whitespace-nowrap text-muted min-[400px]:pl-3 transition-colors group-hover:text-ink">
             {t("header.techBlog")}
           </span>
         </Link>
@@ -38,11 +38,11 @@ export function BlogHeader() {
               <path d="M4 2h6v6M10 2 2 10" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </a>
-          <div className="flex items-center gap-1 sm:border-l sm:border-line sm:pl-4">
+          <div className="flex items-center gap-0.5 min-[400px]:gap-1 sm:border-l sm:border-line sm:pl-4">
             <LanguageToggle />
             <Link
               href="/feed.xml"
-              className="icon-btn"
+              className="icon-btn hidden min-[400px]:inline-flex"
               aria-label={t("header.rssFeed")}
               title={t("header.rssFeed")}
             >

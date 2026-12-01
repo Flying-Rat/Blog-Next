@@ -79,7 +79,7 @@ export function HomePageContent({ posts }: HomePageContentProps) {
         {featuredPost && (
           <Link
             href={`/${getFullSlug(featuredPost)}`}
-            className="group surface-card block p-7 transition-colors duration-300 hover:border-line-strong md:p-12 animate-hero [--animation-delay:240ms]"
+            className="group surface-card block p-5 transition-colors min-[400px]:p-7 duration-300 hover:border-line-strong md:p-12 animate-hero [--animation-delay:240ms]"
           >
             <article>
               <div className="flex flex-wrap items-center justify-between gap-3">

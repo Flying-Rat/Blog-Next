@@ -15,13 +15,13 @@ export function ContactSection() {
 
   return (
     <section className="border-t border-line py-20 md:py-28">
-      <div className="container grid gap-10 lg:grid-cols-[minmax(0,1fr)_26rem] lg:items-end lg:gap-16">
+      <div className="container grid gap-10 md:grid-cols-[minmax(0,1fr)_22rem] md:items-end md:gap-10 lg:grid-cols-[minmax(0,1fr)_26rem] lg:gap-16">
         <div>
           <h2 className="section-title font-display">{t("contact.title")}</h2>
           <p className="section-subtitle mt-5 max-w-md">{t("contact.subtitle")}</p>
         </div>
 
-        <div className="surface-card p-5 sm:p-6">
+        <div className="surface-card w-full max-w-md p-5 sm:p-6">
           <div className="flex items-center gap-4">
             <div className="relative shrink-0">
               <Image

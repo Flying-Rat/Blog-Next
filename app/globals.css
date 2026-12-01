@@ -457,6 +457,14 @@ html.light .logo-dark {
   }
 }
 
+/* An open foldable in landscape is barely 600px tall: a long outline scrolls on its own. */
+.toc-aside {
+  max-height: calc(100dvh - 8rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+}
+
 .toc-link {
   position: relative;
   display: block;
@@ -591,10 +599,17 @@ html.light pre code:not(.hljs) {
   hyphens: auto;
 }
 
+.prose :is(h1, h2, h3, h4) {
+  hyphens: manual;
+  text-wrap: balance;
+}
+
+/* A hyphen inside an identifier or a URL changes what it says. */
 .prose a,
 .prose :not(pre) > code {
   overflow-wrap: anywhere;
   word-break: break-word;
+  hyphens: manual;
 }
 
 .prose a {
@@ -658,5 +673,35 @@ html.light pre code:not(.hljs) {
   *::after {
     animation: none;
     transition: none;
+  }
+}
+
+/* --------------------------------------------------------- small screens */
+
+/* Cover screens of foldables are narrow: categories wrap into rows instead of
+   hiding behind a sideways scroll nobody discovers. */
+@media (max-width: 639px) {
+  .segments {
+    flex-wrap: wrap;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    overflow: visible;
+  }
+
+  .segment {
+    border: 1px solid var(--color-border);
+  }
+
+  .segment[aria-pressed="true"] {
+    border-color: var(--color-text);
+  }
+}
+
+/* A phone on its side (or a foldable's cover screen in landscape) is only a few
+   hundred pixels tall; a pinned header would take a fifth of it, so it scrolls away. */
+@media (max-height: 480px) {
+  .site-header {
+    position: relative;
   }
 }

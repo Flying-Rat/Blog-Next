@@ -114,7 +114,7 @@ export default async function BlogPostPage({ params }: PageProps) {
       <article className="container pt-12 pb-20 md:pt-16 md:pb-28">
         <BackToPostsLink />
 
-        <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_15rem] lg:gap-16 xl:gap-24">
+        <div className="md:grid md:grid-cols-[minmax(0,1fr)_12rem] md:gap-10 lg:grid-cols-[minmax(0,1fr)_15rem] lg:gap-16 xl:gap-24">
           <div className="min-w-0">
             <header className="mb-12 border-b border-line pb-10">
               {post.categories && post.categories.length > 0 && (
@@ -136,10 +136,12 @@ export default async function BlogPostPage({ params }: PageProps) {
               <PostMeta date={post.date} readingTime={post.readingTime} authors={authors} />
             </header>
 
+            {post.tocItems.length > 0 && <TableOfContents items={post.tocItems} variant="inline" />}
+
             <div
               className="prose prose-lg dark:prose-invert max-w-[68ch]
                 prose-headings:font-display prose-headings:font-semibold prose-headings:tracking-tight prose-headings:text-ink
-                prose-h2:text-3xl prose-h2:mt-14 prose-h2:mb-5
+                prose-h2:text-2xl md:prose-h2:text-3xl prose-h2:mt-14 prose-h2:mb-5
                 prose-h3:text-xl prose-h3:mt-10 prose-h3:mb-3
                 prose-h4:text-lg prose-h4:mt-6 prose-h4:mb-2
                 prose-p:text-secondary prose-p:leading-[1.8]
@@ -246,8 +248,8 @@ export default async function BlogPostPage({ params }: PageProps) {
           </div>
 
           {post.tocItems.length > 0 && (
-            <div className="mt-12 lg:mt-0 lg:pt-1">
-              <TableOfContents items={post.tocItems} />
+            <div className="hidden md:block md:pt-1">
+              <TableOfContents items={post.tocItems} variant="aside" />
             </div>
           )}
         </div>

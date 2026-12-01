@@ -7,6 +7,11 @@ interface TableOfContentsProps {
   items: TocItem[];
 }
 
+interface TableOfContentsViewProps extends TableOfContentsProps {
+  /** `inline` sits under the post header on narrow screens; `aside` is the sticky column from md up. */
+  variant: "inline" | "aside";
+}
+
 function TocLinks({ items }: TableOfContentsProps) {
   return (
     <nav className="border-l border-line text-sm">
@@ -25,26 +30,30 @@ function TocLinks({ items }: TableOfContentsProps) {
   );
 }
 
-export function TableOfContents({ items }: TableOfContentsProps) {
+export function TableOfContents({ items, variant }: TableOfContentsViewProps) {
   const { t } = useTranslations();
 
   if (items.length === 0) {
     return null;
   }
 
-  return (
-    <aside className="lg:sticky lg:top-28">
-      <div className="hidden lg:block">
-        <p className="eyebrow mb-4">{t("post.onThisPage")}</p>
-        <TocLinks items={items} />
-      </div>
-
-      <details className="surface-card p-4 lg:hidden">
-        <summary className="eyebrow cursor-pointer">{t("post.onThisPage")}</summary>
-        <div className="mt-4">
+  if (variant === "inline") {
+    return (
+      <details className="surface-card mb-10 p-4 md:hidden">
+        <summary className="eyebrow -m-4 flex min-h-11 cursor-pointer items-center p-4">
+          {t("post.onThisPage")}
+        </summary>
+        <div className="mt-2">
           <TocLinks items={items} />
         </div>
       </details>
+    );
+  }
+
+  return (
+    <aside className="toc-aside sticky top-28 hidden md:block">
+      <p className="eyebrow mb-4">{t("post.onThisPage")}</p>
+      <TocLinks items={items} />
     </aside>
   );
 }
