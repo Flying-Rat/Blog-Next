@@ -11,7 +11,8 @@
     "systemMode": "System mode",
     "languageLabels": {
       "en": "EN",
-      "cs": "CS"
+      "cs": "CS",
+      "ja": "JA"
     }
   },
   "brand": {
@@ -27,7 +28,8 @@
     "noPosts": "No posts yet. Check back soon!",
     "minRead": "min read",
     "searchLabel": "Search posts",
-    "searchPlaceholder": "Search articles"
+    "searchPlaceholder": "Search articles",
+    "inEnglish": "Posts are in English."
   },
   "post": {
     "backToAll": "Back to all posts",
@@ -39,7 +41,8 @@
     "scrollTopLabel": "Scroll to top",
     "newerPost": "Newer post",
     "olderPost": "Older post",
-    "continueReading": "Continue reading"
+    "continueReading": "Continue reading",
+    "inEnglish": "This post is in English."
   },
   "taxonomy": {
     "tagTitle": "Tag",

@@ -58,7 +58,9 @@ export default async function CategoryPage({ params }: PageProps) {
                 <span className="text-accent-ink">{"//"}</span>{" "}
                 <I18nText k="taxonomy.categoryTitle" />
               </p>
-              <h1 className="page-title font-display">{label}</h1>
+              <h1 lang="en" className="page-title font-display">
+                {label}
+              </h1>
             </div>
             <p className="font-mono text-xs text-subtle">
               {posts.length} <I18nText k="taxonomy.postCount" />

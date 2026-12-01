@@ -11,7 +11,8 @@
     "systemMode": "Systémový režim",
     "languageLabels": {
       "en": "EN",
-      "cs": "CS"
+      "cs": "CS",
+      "ja": "JA"
     }
   },
   "brand": {
@@ -27,7 +28,8 @@
     "noPosts": "Zatím žádné články. Zkuste to později.",
     "minRead": "min čtení",
     "searchLabel": "Hledat články",
-    "searchPlaceholder": "Hledat v článcích"
+    "searchPlaceholder": "Hledat v článcích",
+    "inEnglish": "Články píšeme anglicky."
   },
   "post": {
     "backToAll": "Zpět na všechny články",
@@ -39,7 +41,8 @@
     "scrollTopLabel": "Přejít nahoru",
     "newerPost": "Novější článek",
     "olderPost": "Starší článek",
-    "continueReading": "Pokračovat ve čtení"
+    "continueReading": "Pokračovat ve čtení",
+    "inEnglish": "Tento článek je v angličtině."
   },
   "taxonomy": {
     "tagTitle": "Štítek",

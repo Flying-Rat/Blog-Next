@@ -6,6 +6,7 @@ import type { PostMeta } from "../../lib/blog-types";
 import { formatDate, getAuthors, getFullSlug } from "../../lib/blog-utils";
 import { ContactSection } from "./ContactSection";
 import { HomePostFilter } from "./HomePostFilter";
+import { PostLanguageNote } from "./PostLanguageNote";
 
 interface HomePageContentProps {
   posts: PostMeta[];
@@ -72,6 +73,7 @@ export function HomePageContent({ posts }: HomePageContentProps) {
           <p className="section-subtitle mt-6 max-w-xl animate-hero [--animation-delay:160ms]">
             {t("home.subtitle")}
           </p>
+          <PostLanguageNote k="home.inEnglish" className="mt-6" />
         </div>
       </section>
 
@@ -95,12 +97,17 @@ export function HomePageContent({ posts }: HomePageContentProps) {
                 </div>
               </div>
 
-              <h2 className="section-title font-display mt-8 max-w-4xl transition-colors duration-300 group-hover:text-accent-ink">
+              <h2
+                lang="en"
+                className="section-title font-display mt-8 max-w-4xl transition-colors duration-300 group-hover:text-accent-ink"
+              >
                 {featuredPost.title}
               </h2>
 
               {featuredPost.excerpt && (
-                <p className="section-subtitle mt-5 max-w-3xl">{featuredPost.excerpt}</p>
+                <p lang="en" className="section-subtitle mt-5 max-w-3xl">
+                  {featuredPost.excerpt}
+                </p>
               )}
 
               <div className="mt-10 flex flex-col gap-6 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">

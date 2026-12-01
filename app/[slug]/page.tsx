@@ -6,6 +6,7 @@ import { BackToPostsLink } from "../components/blog/BackToPostsLink";
 import { ContactSection } from "../components/blog/ContactSection";
 import { CopyCodeButton } from "../components/blog/CopyCodeButton";
 import { HeadingLinks } from "../components/blog/HeadingLinks";
+import { PostLanguageNote } from "../components/blog/PostLanguageNote";
 import { PostMeta } from "../components/blog/PostMeta";
 import { TableOfContents } from "../components/blog/TableOfContents";
 import { I18nText } from "../i18n/client";
@@ -131,14 +132,18 @@ export default async function BlogPostPage({ params }: PageProps) {
                 </div>
               )}
 
-              <h1 className="post-title font-display mb-8 max-w-4xl">{post.title}</h1>
+              <h1 lang="en" className="post-title font-display mb-8 max-w-4xl">
+                {post.title}
+              </h1>
 
               <PostMeta date={post.date} readingTime={post.readingTime} authors={authors} />
+              <PostLanguageNote k="post.inEnglish" className="mt-5" />
             </header>
 
             {post.tocItems.length > 0 && <TableOfContents items={post.tocItems} variant="inline" />}
 
             <div
+              lang="en"
               className="prose prose-lg dark:prose-invert max-w-[68ch]
                 prose-headings:font-display prose-headings:font-semibold prose-headings:tracking-tight prose-headings:text-ink
                 prose-h2:text-2xl md:prose-h2:text-3xl prose-h2:mt-14 prose-h2:mb-5
@@ -183,7 +188,10 @@ export default async function BlogPostPage({ params }: PageProps) {
                     <span className="eyebrow">
                       ← <I18nText k="post.newerPost" />
                     </span>
-                    <span className="font-display mt-3 block text-lg font-semibold leading-snug transition-colors group-hover:text-accent-ink">
+                    <span
+                      lang="en"
+                      className="font-display mt-3 block text-lg font-semibold leading-snug transition-colors group-hover:text-accent-ink"
+                    >
                       {newerPost.title}
                     </span>
                     <span className="mt-2 block font-mono text-xs text-subtle">
@@ -201,7 +209,10 @@ export default async function BlogPostPage({ params }: PageProps) {
                     <span className="eyebrow">
                       <I18nText k="post.olderPost" /> →
                     </span>
-                    <span className="font-display mt-3 block text-lg font-semibold leading-snug transition-colors group-hover:text-accent-ink">
+                    <span
+                      lang="en"
+                      className="font-display mt-3 block text-lg font-semibold leading-snug transition-colors group-hover:text-accent-ink"
+                    >
                       {olderPost.title}
                     </span>
                     <span className="mt-2 block font-mono text-xs text-subtle">
@@ -230,11 +241,17 @@ export default async function BlogPostPage({ params }: PageProps) {
                           {String(index + 1).padStart(2, "0")}
                         </span>
                         <span>
-                          <span className="font-display block text-lg font-semibold leading-snug transition-colors group-hover:text-accent-ink">
+                          <span
+                            lang="en"
+                            className="font-display block text-lg font-semibold leading-snug transition-colors group-hover:text-accent-ink"
+                          >
                             {related.title}
                           </span>
                           {related.excerpt && (
-                            <span className="mt-1.5 line-clamp-2 block text-sm text-muted">
+                            <span
+                              lang="en"
+                              className="mt-1.5 line-clamp-2 block text-sm text-muted"
+                            >
                               {related.excerpt}
                             </span>
                           )}

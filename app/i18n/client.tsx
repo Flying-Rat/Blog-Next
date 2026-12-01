@@ -10,9 +10,10 @@ import {
 } from "react";
 import cs from "../locales/cs.json";
 import en from "../locales/en.json";
+import ja from "../locales/ja.json";
 import { fallbackLng, type Language, languages } from "./settings";
 
-const dictionaries = { en, cs } as const;
+const dictionaries = { en, cs, ja } as const;
 const STORAGE_KEY = "fr:blog:language";
 
 function resolveTranslation(dictionary: typeof en, key: string): string {

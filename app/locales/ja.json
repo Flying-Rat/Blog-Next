@@ -1,0 +1,86 @@
+{
+  "header": {
+    "techBlog": "技術ブログ",
+    "backToStudio": "スタジオのサイトに戻る",
+    "studio": "スタジオ",
+    "rssFeed": "RSSフィード",
+    "toggleLanguage": "言語を切り替え",
+    "toggleTheme": "テーマを切り替え",
+    "lightMode": "ライトモード",
+    "darkMode": "ダークモード",
+    "systemMode": "システム設定に合わせる",
+    "languageLabels": {
+      "en": "EN",
+      "cs": "CS",
+      "ja": "JA"
+    }
+  },
+  "brand": {
+    "logoAlt": "Flying Rat Studio"
+  },
+  "home": {
+    "title": "ゲーム開発の知見と、技術の深掘り",
+    "subtitle": "実際のプロジェクトから得た現場のノート、ポストモーテム、苦労して学んだ教訓。",
+    "latest": "最新",
+    "readArticle": "記事を読む",
+    "moreArticles": "その他の記事",
+    "allCategories": "すべて",
+    "noPosts": "まだ記事がありません。また見に来てください。",
+    "minRead": "分で読了",
+    "searchLabel": "記事を検索",
+    "searchPlaceholder": "記事を検索",
+    "inEnglish": "記事は英語で公開しています。"
+  },
+  "post": {
+    "backToAll": "記事一覧に戻る",
+    "relatedPosts": "関連記事",
+    "onThisPage": "このページの内容",
+    "copyHeadingLink": "セクションへのリンクをコピー",
+    "notFound": "記事が見つかりません",
+    "scrollTop": "↑ トップ",
+    "scrollTopLabel": "ページの先頭へ戻る",
+    "newerPost": "新しい記事",
+    "olderPost": "古い記事",
+    "continueReading": "続きを読む",
+    "inEnglish": "この記事は英語で書かれています。"
+  },
+  "taxonomy": {
+    "tagTitle": "タグ",
+    "categoryTitle": "カテゴリー",
+    "postCount": "件",
+    "noPosts": "記事が見つかりません。"
+  },
+  "contact": {
+    "title": "一緒に仕事をしませんか？",
+    "subtitle": "プロジェクトの構想がありますか？それとも、私たちと一緒にゲームをつくりたいですか？まずはご一報ください。",
+    "founderName": "Martin Pernica",
+    "founderRole": "創業者",
+    "emailFounder": "Martinにメールする",
+    "available": "受付中",
+    "other": "イベント、コミュニティ、その他のご用件は？Martyまでどうぞ。",
+    "martyAlt": "Flying Rat StudioのMarty",
+    "jobsLead": "チームに加わりませんか？",
+    "jobsLink": "募集中の職種を見る",
+    "findUsOn": "SNSでもお待ちしています。",
+    "hashTag": "#flyingWithRats",
+    "hashTagLabel": "XのFlying Rat Studio",
+    "social": {
+      "github": "GitHub",
+      "discord": "Discord",
+      "x": "X",
+      "youtube": "YouTube"
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "cookies": "Cookieはありません。全部食べちゃいました。🍪",
+    "studioSite": "スタジオのサイト"
+  },
+  "notFound": {
+    "title": "404",
+    "heading": "おっと！このページは飛んでいってしまいました…",
+    "description": "どうやら、うちのネズミがコードの迷路で迷子になったようです。お探しのページは存在しないか、移動したか、あるいは最初から存在しなかったのかもしれません。",
+    "suggestion": "もしかすると、別のブランチに隠れているのかも？",
+    "backHome": "ホームに戻る"
+  }
+}

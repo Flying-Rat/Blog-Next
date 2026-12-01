@@ -14,7 +14,7 @@ interface TableOfContentsViewProps extends TableOfContentsProps {
 
 function TocLinks({ items }: TableOfContentsProps) {
   return (
-    <nav className="border-l border-line text-sm">
+    <nav lang="en" className="border-l border-line text-sm">
       {items.map((item) => (
         <a
           key={item.id}

@@ -22,11 +22,14 @@ export function PostRow({ post, index, headingLevel: Heading = "h3" }: PostRowPr
           {String(index).padStart(2, "0")}
         </span>
         <div className="min-w-0">
-          <Heading className="post-row-title font-display text-xl font-semibold leading-tight md:text-2xl">
+          <Heading
+            lang="en"
+            className="post-row-title font-display text-xl font-semibold leading-tight md:text-2xl"
+          >
             {post.title}
           </Heading>
           {post.excerpt && (
-            <p className="mt-3 line-clamp-2 max-w-2xl text-md leading-relaxed text-muted">
+            <p lang="en" className="mt-3 line-clamp-2 max-w-2xl text-md leading-relaxed text-muted">
               {post.excerpt}
             </p>
           )}

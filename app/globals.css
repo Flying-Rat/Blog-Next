@@ -81,6 +81,20 @@ html {
   -webkit-tap-highlight-color: transparent;
 }
 
+/* Mona Sans and Geist Mono have no Japanese glyphs, so those come from the system.
+   The families are named because the generic ones pick poorly on Windows: MS Gothic
+   for `monospace`, and a thin Yu Gothic for `sans-serif`. */
+html:lang(ja) {
+  --font-japanese:
+    "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Noto Sans CJK JP",
+    "BIZ UDPGothic", "Yu Gothic UI", "Meiryo";
+  --font-sans: var(--font-mona), var(--font-japanese), sans-serif;
+  --font-mono:
+    var(--font-geist-mono), ui-monospace, "SF Mono", Menlo, var(--font-japanese), monospace;
+  line-break: strict;
+  text-autospace: normal;
+}
+
 body {
   font-family: var(--font-sans);
   background: var(--color-bg);
@@ -186,6 +200,19 @@ html.light .logo-dark {
     font-stretch: 114%;
     letter-spacing: -0.04em;
     text-wrap: balance;
+  }
+
+  /* Japanese glyphs fill the whole em box and have no wide cut: headings set for
+     Latin would touch, and should break between phrases. The heading itself has
+     to be Japanese: posts stay English in every language and carry `lang="en"`. */
+  :is(.font-display, .page-title, .section-title, .post-title):lang(ja) {
+    letter-spacing: 0;
+    word-break: auto-phrase;
+    overflow-wrap: anywhere;
+  }
+
+  :is(.page-title, .section-title, .post-title):lang(ja) {
+    line-height: 1.22;
   }
 
   .section-subtitle {
