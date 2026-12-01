@@ -9,11 +9,17 @@ export function BackToPostsLink() {
   return (
     <Link
       href="/"
-      className="inline-flex items-center gap-2 text-sm text-[var(--color-text-muted)] hover:text-[var(--color-text)] mb-8 transition-colors"
+      className="group eyebrow mb-10 inline-flex items-center gap-2 text-muted transition-colors hover:text-ink"
     >
-      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <title>{t("post.backToAll")}</title>
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
+      <svg
+        className="size-3.5 transition-transform group-hover:-translate-x-0.5"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+        strokeWidth={1.75}
+        aria-hidden="true"
+      >
+        <path strokeLinecap="round" strokeLinejoin="round" d="M19 12H5m5-5-5 5 5 5" />
       </svg>
       {t("post.backToAll")}
     </Link>

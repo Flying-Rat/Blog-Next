@@ -19,7 +19,12 @@ export function ScrollProgress() {
   const [progress, setProgress] = useState(0);
   const frame = useRef<number | null>(null);
   const pathname = usePathname();
-  const isPostRoute = pathname?.startsWith("/post/");
+  // Posts live at the root (`/<slug>-<id>`); the index and the taxonomy pages are lists.
+  const isPostRoute =
+    !!pathname &&
+    pathname !== "/" &&
+    !pathname.startsWith("/categories/") &&
+    !pathname.startsWith("/tags/");
 
   useEffect(() => {
     if (!isPostRoute) {
@@ -63,9 +68,9 @@ export function ScrollProgress() {
   }
 
   return (
-    <div className="fixed top-0 left-0 right-0 h-1 z-[60] pointer-events-none">
+    <div className="pointer-events-none fixed top-0 right-0 left-0 z-[60] h-0.5">
       <div
-        className="scroll-progress-bar h-full bg-[var(--color-accent)]"
+        className="scroll-progress-bar h-full bg-accent"
         style={{ transform: `scaleX(${progress})` }}
       />
     </div>

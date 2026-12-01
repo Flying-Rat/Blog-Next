@@ -1,7 +1,7 @@
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import type { Metadata } from "next";
-import { Inter, Space_Grotesk } from "next/font/google";
+import { Geist_Mono, Mona_Sans } from "next/font/google";
 import "./globals.css";
 import { ConsoleEasterEgg } from "./components/blog/ConsoleEasterEgg";
 import { ScrollProgress } from "./components/blog/ScrollProgress";
@@ -9,16 +9,18 @@ import { ThemeProvider } from "./components/ThemeProvider";
 import { I18nProvider } from "./i18n/client";
 import { fallbackLng } from "./i18n/settings";
 
-const inter = Inter({
+// Mona Sans ships a width axis; headings use the wide cut (see `.font-display`).
+const monaSans = Mona_Sans({
   subsets: ["latin", "latin-ext"],
   display: "swap",
-  variable: "--font-inter",
+  axes: ["wdth"],
+  variable: "--font-mona",
 });
 
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
+const geistMono = Geist_Mono({
+  subsets: ["latin", "latin-ext"],
   display: "swap",
-  variable: "--font-display",
+  variable: "--font-geist-mono",
 });
 
 export const metadata: Metadata = {
@@ -66,11 +68,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html
       lang={fallbackLng}
-      className={`${inter.variable} ${spaceGrotesk.variable}`}
+      className={`${monaSans.variable} ${geistMono.variable}`}
       data-scroll-behavior="smooth"
       suppressHydrationWarning
     >
-      <body className="bg-[var(--color-bg)] text-[var(--color-text)] antialiased transition-colors">
+      <body className="bg-page text-ink antialiased">
         <ThemeProvider>
           <I18nProvider>
             <ScrollProgress />

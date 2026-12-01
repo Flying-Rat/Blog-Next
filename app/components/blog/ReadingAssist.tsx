@@ -74,7 +74,7 @@ export function ReadingAssist() {
     <button
       type="button"
       onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-      className="scroll-top-btn fixed bottom-6 right-6 z-50 glass-subtle border border-[var(--color-border)]/40 text-[var(--color-text-muted)] hover:text-[var(--color-accent)] transition-all duration-300 px-3 py-2 rounded-full text-sm"
+      className="glass fixed right-6 bottom-6 z-50 rounded-full border border-line px-3.5 py-2 font-mono text-xs text-muted transition-colors hover:text-ink"
       aria-label={t("post.scrollTopLabel")}
     >
       {t("post.scrollTop")}
